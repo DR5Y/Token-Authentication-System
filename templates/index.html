@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Token Authentication System{% endblock %}
+
+{% block content %}
+<h1>🔐 Token Authentication System</h1>
+<p style="text-align: center; color: #666; margin-bottom: 30px;">
+    Secure Token-Based Authentication for CET324
+</p>
+
+<div class="info-box">
+    <h3 style="color: #667eea; margin-bottom: 10px;">Welcome!</h3>
+    <p>This is a secure token-based authentication system that demonstrates:</p>
+    <ul style="margin: 10px 0 10px 20px; color: #555;">
+        <li>Secure user registration and login</li>
+        <li>Token generation and validation</li>
+        <li>Session management</li>
+        <li>Password hashing</li>
+    </ul>
+</div>
+
+<a href="{{ url_for('login') }}" class="btn">Login</a>
+<a href="{{ url_for('register') }}" class="btn btn-secondary">Register</a>
+{% endblock %}
